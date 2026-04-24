@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(211, 211, 211);
+}
+
+h1{
+    background-color: rgb(255, 228, 225);
+    color: rgb(139, 0, 0);
+}
+
+div{
+    color: rgb(128, 128, 138);
+
+}
+
+li::marker{
+    color: rgb(128, 128, 138);
+}
+
+ul>li>a{
+    color: rgb(34, 139, 34);
+    background-color: white;
+}
+
+p{
+    background-color: white;
+    color: rgb(251, 218, 84);
+}
